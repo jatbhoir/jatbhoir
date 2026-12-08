@@ -39,7 +39,7 @@
  
  <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 127 - 132 of [Pick Me Up](https://anilist.co/manga/159441) (03:16 08 December 2026)
+-   📖 Read chapter 127 - 134 of [Pick Me Up](https://anilist.co/manga/159441) (13:23 08 December 2026)
 -   📖 Read chapter 121 - 126 of [Pick Me Up](https://anilist.co/manga/159441) (17:50 01 December 2026)
 -   📖 Read chapter 113 - 120 of [Pick Me Up](https://anilist.co/manga/159441) (03:14 30 November 2026)
 -   📖 Read chapter 51 - 112 of [Pick Me Up](https://anilist.co/manga/159441) (11:13 29 November 2026)
