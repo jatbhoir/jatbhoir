@@ -39,11 +39,11 @@
  
  <!-- ANILIST_ACTIVITY:start -->
 
+-   📺 Watched episode 10 of [Overgeared](https://anilist.co/anime/212888) (02:19 15 December 2026)
 -   📺 Watched episode 10 of [The Apothecary Diaries Season 3](https://anilist.co/anime/195516) (07:34 12 December 2026)
 -   📖 Read chapter 135 - 139 of [Pick Me Up](https://anilist.co/manga/159441) (13:24 09 December 2026)
 -   📖 Read chapter 127 - 134 of [Pick Me Up](https://anilist.co/manga/159441) (13:23 08 December 2026)
 -   📖 Read chapter 121 - 126 of [Pick Me Up](https://anilist.co/manga/159441) (17:50 01 December 2026)
--   📖 Read chapter 113 - 120 of [Pick Me Up](https://anilist.co/manga/159441) (03:14 30 November 2026)
 
  <!-- ANILIST_ACTIVITY:end -->
 </div>
